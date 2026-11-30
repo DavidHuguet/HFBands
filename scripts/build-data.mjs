@@ -16,20 +16,18 @@ const SQL = {
            b.pk_num_id_band AS id_band, b.txt_nameband AS nom_groupe,
            st.txt_namestyle AS style_principal, b.txt_detailedstyle AS style_detaille,
            sc.txt_scene_name AS scene, co.txt_name_fr_country AS pays,
-           co.txt_code_2_country AS code_pays, n.txt_notoriety AS notoriete,
-           EXTRACT(EPOCH FROM (c.concert_endtime - c.concert_begintime)) / 60.0 AS duree_minutes
+           co.txt_code_2_country AS code_pays
     FROM public.hfbands_concert c
     LEFT JOIN public.hfbands_bands b ON b.pk_num_id_band = c.fk_num_id_band
     LEFT JOIN public.hfbands_scene sc ON sc.pk_num_id_scene = c.fk_num_id_scene
     LEFT JOIN public.hfbands_styles st ON st.pk_num_id_style = b.fk_num_id_style
     LEFT JOIN public.hfbands_country co ON co.pk_num_id_country = b.fk_num_id_country
-    LEFT JOIN public.hfbands_notoriety n ON n.pk_num_id_notoriety = b.fk_num_id_notoriety
     ORDER BY c.concert_date, c.concert_begintime`,
   bands: `
     SELECT b.pk_num_id_band AS id_band, b.txt_nameband AS nom_groupe,
            b.txt_detailedstyle AS style_detaille, st.txt_namestyle AS style_principal,
            co.txt_name_fr_country AS pays, co.txt_code_2_country AS code_pays,
-           n.txt_notoriety AS notoriete, b.txt_bio_band AS bio,
+           b.txt_bio_band AS bio,
            COUNT(DISTINCT c.pk_num_id_concert) AS nb_concerts
     FROM public.hfbands_bands b
     LEFT JOIN public.hfbands_styles st ON st.pk_num_id_style = b.fk_num_id_style
@@ -53,7 +51,6 @@ const SQL = {
 function demoData() {
   const styles = ["Death Metal", "Black Metal", "Thrash Metal", "Hardcore", "Metalcore", "Doom", "Stoner", "Grindcore"];
   const pays = ["France", "USA", "Suède", "Norvège", "Allemagne", "Royaume-Uni"];
-  const notorietes = ["Tête d'affiche", "Notoire", "Confirmé", "Émergent"];
   const scenes = ["Mainstage 1", "Mainstage 2", "Altar", "Temple", "Valley", "Warzone"];
   const prefixes = ["Abyssal", "Iron", "Crimson", "Hollow", "Storm", "Necro", "Void", "Ashen", "Grim", "Solar", "Frost", "Thunder"];
   const suffixes = ["Requiem", "Tempest", "Dominion", "Legion", "Cathedral", "Vortex", "Ember", "Serpent", "Monolith", "Gauntlet"];
@@ -68,7 +65,6 @@ function demoData() {
       nom_groupe: `${prefixes[Math.floor(rnd() * prefixes.length)]} ${suffixes[Math.floor(rnd() * suffixes.length)]}`,
       style_principal: style, style_detaille: `${style} moderne`,
       pays: pays[Math.floor(rnd() * pays.length)], code_pays: "XX",
-      notoriete: notorietes[Math.floor(rnd() * notorietes.length)],
     });
   }
   const concerts = []; let idc = 1;
@@ -81,8 +77,7 @@ function demoData() {
         id_concert: idc++, concert_date: jour,
         heure_debut: `${String(h).padStart(2, "0")}:${rnd() < 0.5 ? "00" : "30"}`,
         id_band: b.id_band, nom_groupe: b.nom_groupe, style_principal: b.style_principal,
-        scene, pays: b.pays, notoriete: b.notoriete,
-        duree_minutes: 45 + Math.floor(rnd() * 4) * 15,
+        scene, pays: b.pays,
       });
     }
   }
@@ -133,11 +128,9 @@ const { mode, concerts, bands, styles, recommandations } = await loadData();
 const kpis = {
   nb_concerts: count(concerts),
   nb_groupes: count(bands),
-  duree_moyenne: count(concerts) ? Math.round((sum(concerts, (c) => c.duree_minutes) / count(concerts)) * 10) / 10 : 0,
   nb_scenes: new Set(concerts.map((c) => c.scene)).size,
 };
 const byBand = groupCount(concerts, "nom_groupe");
-const noto = new Map(bands.map((b) => [b.nom_groupe, b.notoriete]));
 const scenes = [...new Set(concerts.map((c) => c.scene))].sort();
 const heures = [...new Set(concerts.map((c) => String(c.heure_debut).slice(0, 2)))].sort();
 
@@ -146,11 +139,10 @@ const files = {
   "kpis.json": kpis,
   "mode.json": { mode },
   "concerts-jour.json": groupCount(concerts, "concert_date").sort((a, b) => a.label.localeCompare(b.label)),
-  "top-groupes.json": byBand.slice(0, 20).map((x) => ({ ...x, notoriete: noto.get(x.label) || "" })),
+  "top-groupes.json": byBand.slice(0, 20),
   "repartitions.json": {
     styles: groupCount(bands, "style_principal"),
     pays: groupCount(bands, "pays"),
-    notoriete: groupCount(bands, "notoriete"),
   },
   "charge-scenes.json": {
     scenes, heures,
@@ -163,10 +155,8 @@ const files = {
   "recommandations.json": recommandations,
   "programmation.json": concerts.map((c) => ({
     date: String(c.concert_date).slice(0, 10),
-    heure: String(c.heure_debut).slice(0, 5),
     scene: c.scene, nom_groupe: c.nom_groupe, style: c.style_principal,
-    pays: c.pays, notoriete: c.notoriete,
-    duree: Math.round(Number(c.duree_minutes) || 0),
+    pays: c.pays,
   })),
 };
 for (const [name, data] of Object.entries(files)) {

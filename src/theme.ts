@@ -1,15 +1,17 @@
-// Charte Hellfest (hellfest.fr)
+// Charte Archi-Volt (bleu #294EAA base)
 export const COLORS = {
-  rouge: "#E31C23",
-  rougeSombre: "#A31621",
+  bleu: "#294EAA",
+  bleuClair: "#3A61D2",
+  bleuFonce: "#1A367A",
+  bleuTresClair: "#4F77E0",
+  bleuTresFonce: "#0A205A",
   noir: "#0A0A0A",
   blanc: "#F5F5F5",
-  orange: "#FF6A13",
 };
 
 const PALETTE = [
-  "#E31C23", "#C41220", "#A31621", "#7B0F0F", "#5C0A0A",
-  "#FF6A13", "#8B0000", "#B03030", "#4A0E0E", "#3D0000",
+  "#294EAA", "#3A61D2", "#1A367A", "#4F77E0", "#0A205A",
+  "#5D7CF0", "#6A8BE8", "#25418F", "#7B9CE8", "#152E6F",
 ];
 
 export function colorFor(label: string): string {
@@ -18,5 +20,5 @@ export function colorFor(label: string): string {
   return PALETTE[h % PALETTE.length];
 }
 
-export const MAIN_RED = COLORS.rouge;
-export const ACCENT_ORANGE = COLORS.orange;
+export const MAIN_BLUE = COLORS.bleu;
+export const ACCENT_LIGHT = COLORS.bleuClair;

@@ -1,13 +1,17 @@
 export interface Kpis {
   nb_concerts: number;
   nb_groupes: number;
-  duree_moyenne: number;
   nb_scenes: number;
 }
 export interface LabelValue {
   label: string;
   value: number;
   notoriete?: string;
+}
+export interface YearStyleData {
+  label: string;
+  total: number;
+  styles: { style: string; value: number }[];
 }
 export interface Repartitions {
   styles: LabelValue[];
@@ -34,13 +38,10 @@ export interface Reco {
 }
 export interface ProgrammeRow {
   date: string;
-  heure: string;
   scene: string;
   nom_groupe: string;
   style: string;
   pays: string;
-  notoriete: string;
-  duree: number;
 }
 
 async function get<T>(name: string): Promise<T> {
@@ -53,6 +54,7 @@ export const api = {
   mode: () => get<{ mode: string }>("mode"),
   kpis: () => get<Kpis>("kpis"),
   concertsJour: () => get<LabelValue[]>("concerts-jour"),
+  concertsAnnee: () => get<YearStyleData[]>("concerts-annee"),
   topGroupes: () => get<LabelValue[]>("top-groupes"),
   repartitions: () => get<Repartitions>("repartitions"),
   chargeScenes: () => get<ChargeScenes>("charge-scenes"),

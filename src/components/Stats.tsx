@@ -25,11 +25,21 @@ export function Card({ title, children, className = "" }: {
   );
 }
 
-export function BarStat({ title, data, vertical = false, height = 280, colorLabelKey }: {
-  title: string; data: LabelValue[]; vertical?: boolean; height?: number; colorLabelKey?: boolean;
+export function BarStat({ title, data, vertical = false, height = 280, colorLabelKey, styles = [] }: {
+  title: string; data: LabelValue[]; vertical?: boolean; height?: number; colorLabelKey?: boolean; styles?: string[];
 }) {
   return (
     <Card title={title}>
+      {styles.length > 0 && (
+        <div className="flex gap-2 text-[11px] flex-wrap mb-3">
+          {styles.map((s) => (
+            <span key={s} className="flex items-center gap-1 text-[#B8B8B8]">
+              <span className="inline-block w-2.5 h-2.5 rounded-full" style={{ background: colorFor(s) }} />
+              {s}
+            </span>
+          ))}
+        </div>
+      )}
       <ResponsiveContainer width="100%" height={height}>
         <BarChart data={data} layout={vertical ? "vertical" : "horizontal"} margin={{ top: 5, right: 15, left: vertical ? 90 : 0, bottom: 5 }}>
           <CartesianGrid stroke="#2A2A2A" strokeDasharray="3 3" horizontal={!vertical} vertical={vertical} />
@@ -47,7 +57,7 @@ export function BarStat({ title, data, vertical = false, height = 280, colorLabe
           <Tooltip contentStyle={tooltipStyle} cursor={{ fill: "#FFFFFF11" }} />
           <Bar dataKey="value" radius={[4, 4, 0, 0]}>
             {data.map((d) => (
-              <Cell key={d.label} fill={colorLabelKey ? colorFor(d.label) : "#E31C23"} />
+              <Cell key={d.label} fill={colorLabelKey ? colorFor(d.label) : "#294EAA"} />
             ))}
           </Bar>
         </BarChart>

@@ -3,13 +3,14 @@ import {
   forceCenter, forceCollide, forceLink, forceManyBody, forceSimulation,
   type Simulation, type SimulationNodeDatum,
 } from "d3-force";
-import type { Reco } from "../api";
+import type { Reco, ProgrammeRow } from "../api";
 import { colorFor } from "../theme";
 
 interface GNode extends SimulationNodeDatum {
   id: string;
   style: string;
   degree: number;
+  concertCount: number;
 }
 interface GLink {
   source: string | GNode;
@@ -17,8 +18,8 @@ interface GLink {
   relation: string;
 }
 
-export function RecoGraph({ recos, title = "Recommandations de groupes" }: {
-  recos: Reco[]; title?: string;
+export function RecoGraph({ recos, programme, title = "Recommandations de groupes" }: {
+  recos: Reco[]; programme?: ProgrammeRow[]; title?: string;
 }) {
   const ref = useRef<SVGSVGElement>(null);
   const simRef = useRef<Simulation<GNode, GLink> | null>(null);
@@ -30,6 +31,17 @@ export function RecoGraph({ recos, title = "Recommandations de groupes" }: {
   const dragRef = useRef<{ id: string; dx: number; dy: number } | null>(null);
   const panRef = useRef<{ x: number; y: number } | null>(null);
 
+  // Calculer le nombre de concerts par groupe
+  const concertCounts = useMemo(() => {
+    const counts: Record<string, number> = {};
+    if (programme) {
+      for (const p of programme) {
+        counts[p.nom_groupe] = (counts[p.nom_groupe] || 0) + 1;
+      }
+    }
+    return counts;
+  }, [programme]);
+
   const { initNodes, initLinks, styles } = useMemo(() => {
     const map = new Map<string, GNode>();
     const ls: GLink[] = [];
@@ -37,7 +49,12 @@ export function RecoGraph({ recos, title = "Recommandations de groupes" }: {
     for (const r of recos) {
       for (const [band, style] of [[r.band1, r.style1], [r.band2, r.style2]] as [string, string][]) {
         if (!map.has(band)) {
-          map.set(band, { id: band, style, degree: 0 });
+          map.set(band, { 
+            id: band, 
+            style, 
+            degree: 0,
+            concertCount: concertCounts[band] || 0
+          });
           st.add(style);
         }
       }
@@ -46,7 +63,7 @@ export function RecoGraph({ recos, title = "Recommandations de groupes" }: {
       map.get(r.band2)!.degree++;
     }
     return { initNodes: [...map.values()], initLinks: ls, styles: [...st].sort() };
-  }, [recos]);
+  }, [recos, concertCounts]);
 
   useEffect(() => {
     const W = 900, H = 520;
@@ -54,7 +71,7 @@ export function RecoGraph({ recos, title = "Recommandations de groupes" }: {
       .force("charge", forceManyBody().strength(-160))
       .force("link", forceLink<GNode, GLink>(initLinks).id((d) => d.id).distance(90).strength(0.4))
       .force("center", forceCenter(W / 2, H / 2))
-      .force("collide", forceCollide<GNode>((d) => 6 + Math.sqrt(d.degree) * 2.5))
+      .force("collide", forceCollide<GNode>((d) => 6 + Math.sqrt(d.concertCount) * 2.5))
       .on("tick", () => {
         setNodes(initNodes.map((n) => ({ ...n, x: n.x, y: n.y })));
         setLinks(initLinks.map((l) => ({ ...l })));
@@ -129,14 +146,15 @@ export function RecoGraph({ recos, title = "Recommandations de groupes" }: {
             <line key={i}
               x1={toXY(an.x, 450)} y1={toXY(an.y, 260)}
               x2={toXY(bn.x, 450)} y2={toXY(bn.y, 260)}
-              stroke={selected ? (active ? "#E31C23" : "#2A2A2A") : "#4A3A3A"}
+              stroke={selected ? (active ? "#294EAA" : "#2A2A2A") : "#4A3A3A"}
               strokeWidth={active ? 1.5 : 0.8}
               opacity={active ? 0.85 : 0.25}
             />
           );
         })}
         {nodes.map((n) => {
-          const r = 5 + Math.sqrt(n.degree) * 2;
+          // Rayon proportionnel au nombre de concerts (min 5, max selon les données)
+          const r = 5 + Math.sqrt(n.concertCount) * 2;
           const active = !selected || neighbors.has(n.id);
           return (
             <g key={n.id} transform={`translate(${toXY(n.x, 450)},${toXY(n.y, 260)})`}
