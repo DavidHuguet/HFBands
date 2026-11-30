@@ -147,9 +147,9 @@ export default function App() {
       </main>
 
       <footer className="px-6 py-4 text-[11px] text-[#8B8B8B] border-t border-[#2A2A2A]">
-        HFBands — reproduction du dashboard Superset « Hellfest — Programmation &amp; Groupes » (chartes : reprod. Superset / charte Hellfest).
+        HFBands — reproduction du dashboard Superset « Hellfest — Programmation &amp; Groupes » (chartes : reprod. Superset / charte Archi-Volt).
         <br />
-        Créé par <span className="text-[#294EAA]">Archi-Volt</span> — v0.0.5
+        Créé par <span className="text-[#294EAA]">Archi-Volt</span> — v0.0.5 — <a href="/VERSIONS.md" className="text-[#294EAA] hover:underline">Historique des versions</a>
       </footer>
     </div>
   );
