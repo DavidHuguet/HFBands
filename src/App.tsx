@@ -82,7 +82,7 @@ export default function App() {
     : concertsJour;
   
   const filteredTopGroupes = filteredProgramme.length > 0
-    ? [...new Map(filteredProgramme.map(p => [p.nom_groupe, { label: p.nom_groupe, value: filteredProgramme.filter(pp => pp.nom_groupe === p.nom_groupe).length }])).values()]
+    ? [...new Map(filteredProgramme.map(p => [p.nom_groupe, { label: p.nom_groupe, value: filteredProgramme.filter(pp => pp.nom_groupe === p.nom_groupe).length, style: p.style }])).values()]
         .sort((a, b) => b.value - a.value).slice(0, 20)
     : topGroupes;
 
