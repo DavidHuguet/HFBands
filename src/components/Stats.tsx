@@ -57,7 +57,7 @@ export function BarStat({ title, data, vertical = false, height = 280, colorLabe
           <Tooltip contentStyle={tooltipStyle} cursor={{ fill: "#FFFFFF11" }} />
           <Bar dataKey="value" radius={[4, 4, 0, 0]}>
             {data.map((d) => (
-              <Cell key={d.label} fill={colorLabelKey ? colorFor(d.style || d.label) : "#294EAA"} />
+              <Cell key={d.label} fill={colorLabelKey ? colorFor(d.style ? d.style : d.label) : "#294EAA"} />
             ))}
           </Bar>
         </BarChart>
