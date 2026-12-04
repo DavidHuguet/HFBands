@@ -133,7 +133,7 @@ export default function App() {
 
         <div className="grid gap-4 lg:grid-cols-2">
           <TimelineYear data={filteredConcertsAnnee} height={280} styles={[...new Set(filteredConcertsAnnee.flatMap((d) => d.styles.map((s) => s.style)))]} />
-          <BarStat title="Top 20 groupes" data={filteredTopGroupes} vertical height={520} colorLabelKey styles={styleOptions} />
+          <BarStat title="Top 20 groupes" data={filteredTopGroupes} vertical height={520} colorLabelKey styles={[...new Set(filteredTopGroupes.map(g => filteredProgramme.find(p => p.nom_groupe === g.label)?.style || "").filter(Boolean))]} />
         </div>
 
         {filteredRepartitions && (
