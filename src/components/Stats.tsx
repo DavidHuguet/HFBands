@@ -25,8 +25,8 @@ export function Card({ title, children, className = "" }: {
   );
 }
 
-export function BarStat({ title, data, vertical = false, height = 280, colorLabelKey, styles = [] }: {
-  title: string; data: LabelValue[]; vertical?: boolean; height?: number; colorLabelKey?: boolean; styles?: string[];
+export function BarStat({ title, data, vertical = false, height = 280, colorLabelKey, styles = [], getColor }: {
+  title: string; data: LabelValue[]; vertical?: boolean; height?: number; colorLabelKey?: boolean; styles?: string[]; getColor?: (label: string) => string;
 }) {
   return (
     <Card title={title}>
@@ -57,7 +57,7 @@ export function BarStat({ title, data, vertical = false, height = 280, colorLabe
           <Tooltip contentStyle={tooltipStyle} cursor={{ fill: "#FFFFFF11" }} />
           <Bar dataKey="value" radius={[4, 4, 0, 0]}>
             {data.map((d) => (
-              <Cell key={d.label} fill={colorLabelKey ? colorFor(d.style ? d.style : d.label) : "#294EAA"} />
+              <Cell key={d.label} fill={getColor ? getColor(d.label) : colorLabelKey ? colorFor(d.label) : "#294EAA"} />
             ))}
           </Bar>
         </BarChart>

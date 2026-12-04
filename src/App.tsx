@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import type { MouseEvent } from "react";
 import { api, type ChargeScenes, type Kpis, type LabelValue, type ProgrammeRow, type Reco, type Repartitions, type StyleRow, type YearStyleData } from "./api";
+import { colorFor } from "./theme";
 import { KpiCards } from "./components/KpiCards";
 import { BarStat, Card, PieStat } from "./components/Stats";
 import { TimelineYear } from "./components/TimelineYear";
@@ -81,8 +82,15 @@ export default function App() {
     ? [...new Map(filteredProgramme.map(p => [p.date, { label: p.date, value: filteredProgramme.filter(pp => pp.date === p.date).length }])).values()].sort((a, b) => b.value - a.value)
     : concertsJour;
   
+  // Map groupe -> style pour colorer les barres
+  const groupStyleMap = new Map<string, string>(
+    filteredProgramme.length > 0
+      ? [...new Set(filteredProgramme.map(p => p.nom_groupe))].map(name => [name, filteredProgramme.find(p => p.nom_groupe === name)!.style])
+      : []
+  );
+
   const filteredTopGroupes = filteredProgramme.length > 0
-    ? [...new Map(filteredProgramme.map(p => [p.nom_groupe, { label: p.nom_groupe, value: filteredProgramme.filter(pp => pp.nom_groupe === p.nom_groupe).length, style: p.style }])).values()]
+    ? [...new Map(filteredProgramme.map(p => [p.nom_groupe, { label: p.nom_groupe, value: filteredProgramme.filter(pp => pp.nom_groupe === p.nom_groupe).length }])).values()]
         .sort((a, b) => b.value - a.value).slice(0, 20)
     : topGroupes;
 
@@ -133,7 +141,7 @@ export default function App() {
 
         <div className="grid gap-4 lg:grid-cols-2">
           <TimelineYear data={filteredConcertsAnnee} height={280} styles={[...new Set(filteredConcertsAnnee.flatMap((d) => d.styles.map((s) => s.style)))]} />
-          <BarStat title="Top 20 groupes" data={filteredTopGroupes} vertical height={520} colorLabelKey styles={[...new Set(filteredTopGroupes.map(g => filteredProgramme.find(p => p.nom_groupe === g.label)?.style || "").filter(Boolean))]} />
+          <BarStat title="Top 20 groupes" data={filteredTopGroupes} vertical height={520} colorLabelKey styles={[...new Set([...groupStyleMap.values()])]} getColor={(label) => colorFor(groupStyleMap.get(label) || label)} />
         </div>
 
         {filteredRepartitions && (
