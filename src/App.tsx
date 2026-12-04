@@ -132,7 +132,7 @@ export default function App() {
         <RecoGraph recos={filteredRecos} programme={filteredProgramme} />
 
         <div className="grid gap-4 lg:grid-cols-2">
-          <TimelineYear data={filteredConcertsAnnee} height={280} styles={styleOptions} />
+          <TimelineYear data={filteredConcertsAnnee} height={280} styles={[...new Set(filteredConcertsAnnee.flatMap((d) => d.styles.map((s) => s.style)))]} />
           <BarStat title="Top 20 groupes" data={filteredTopGroupes} vertical height={520} colorLabelKey styles={styleOptions} />
         </div>
 
