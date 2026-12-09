@@ -7,7 +7,6 @@ export interface LabelValue {
   label: string;
   value: number;
   notoriete?: string;
-  style?: string;
 }
 export interface YearStyleData {
   label: string;

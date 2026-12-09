@@ -51,9 +51,9 @@ export function ProgramTable({ rows, filters }: {
             {view.map((r, i) => (
               <tr key={i} className="hover:bg-[#1E1E1E]">
                 <td className="px-2 py-1.5 text-[#B8B8B8]">{r.date}</td>
-                <td className="px-2 py-1.5" style={{ color: colorFor(r.scene) }}>{r.scene}</td>
+                <td className="px-2 py-1.5">{r.scene}</td>
                 <td className="px-2 py-1.5 font-semibold">{r.nom_groupe}</td>
-                <td className="px-2 py-1.5">{r.style}</td>
+                <td className="px-2 py-1.5" style={{ color: colorFor(r.style) }}>{r.style}</td>
                 <td className="px-2 py-1.5 text-[#B8B8B8]">{r.pays}</td>
               </tr>
             ))}
