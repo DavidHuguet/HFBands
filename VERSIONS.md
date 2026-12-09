@@ -140,7 +140,7 @@
 
 ### Bugs connus
 
-- [ ] BUG001 REPARTITION PAR PAYS - Affichage de la carte des pays des groupes selectionnes KO
+- [x] BUG001 REPARTITION PAR PAYS - Affichage de la carte des pays des groupes selectionnes KO
 - [x] BUG002 CONCERTS PAR ANNEE - La legende ne se met pas a jour avec les filtres
 - [x] BUG003 TOP 20 GROUPES - Le visuel ne se met pas a jour avec les filtres
 - [x] BUG004 PROGRAMMATION - Afficher le nom de la scene en blanc et le nom des groupes de la couleur de leur style

@@ -36,7 +36,7 @@ const COLOR_RANGE = [
 
 // Couleurs par défaut pour les pays non dans les données
 const DEFAULT_COLOR = "#1A2A4A";
-// Données des pays avec leurs codes ISO (simplifié)
+// Map pour correspondre les noms de pays dans les données aux codes ISO
 const COUNTRIES_MAP: Record<string, string> = {
   "USA": "US",
   "Royaume-Uni": "GB",
@@ -60,9 +60,34 @@ const COUNTRIES_MAP: Record<string, string> = {
   "Pologne": "PL",
 };
 
-// GeoJSON depuis un CDN fiable
-// Utilisation d'un topoJSON complet du monde
-const geoUrl = "https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json";
+// Map pour correspondre les noms de pays du GeoJSON (world-atlas) aux labels de nos données
+const GEO_NAME_TO_DATA_LABEL: Record<string, string> = {
+  "United States of America": "USA",
+  "United States": "USA",
+  "United Kingdom": "Royaume-Uni",
+  "Germany": "Allemagne",
+  "Norway": "Norvège",
+  "Sweden": "Suède",
+  "Netherlands": "Pays-Bas",
+  "Belgium": "Belgique",
+  "Switzerland": "Suisse",
+  "Spain": "Espagne",
+  "Italy": "Italie",
+  "Canada": "Canada",
+  "Australia": "Australie",
+  "Brazil": "Brésil",
+  "Japan": "Japon",
+  "Finland": "Finlande",
+  "Denmark": "Danemark",
+  "Austria": "Autriche",
+  "Ireland": "Irlande",
+  "Poland": "Pologne",
+  "France": "France",
+};
+
+// GeoJSON local pour éviter les problèmes de CORS
+// Fichier téléchargé depuis world-atlas@2
+const geoUrl = "/data/world-atlas.json";
 // Map ISO_A3 vers ISO_A2 pour correspondance
 const ISO_A3_TO_A2: Record<string, string> = {
   "GBR": "GB",  // Royaume-Uni
@@ -110,21 +135,18 @@ export function WorldMap({ data, height = 400 }: WorldMapProps) {
     return Math.max(...data.map((d) => d.value));
   }, [data]);
 
-  // Créer une map des valeurs par code pays
+  // Créer une map des valeurs par label de pays (directement depuis les données)
   const valueMap = useMemo(() => {
     const map: Record<string, number> = {};
     data.forEach((d) => {
-      const code = COUNTRIES_MAP[d.label] || d.label;
-      map[code] = d.value;
+      map[d.label] = d.value;
     });
     return map;
   }, [data]);
 
-
   // Fonction pour déterminer la couleur d'un pays
-  const getCountryColor = (countryCode: string) => {
-    const a2Code = ISO_A3_TO_A2[countryCode] || countryCode;
-    const value = valueMap[a2Code];
+  const getCountryColor = (label: string) => {
+    const value = valueMap[label];
     if (value === undefined) return DEFAULT_COLOR;
     const normalized = maxValue > 0 ? value / maxValue : 0;
     const index = Math.floor(normalized * (COLOR_RANGE.length - 1));
@@ -165,8 +187,9 @@ export function WorldMap({ data, height = 400 }: WorldMapProps) {
             <Geographies geography={geoData} fill={DEFAULT_COLOR} stroke="#3A3A3A" strokeWidth={0.5}>
               {({ geographies }: { geographies: any[] }) =>
                 geographies.map((geo: any) => {
-                  const countryCode = geo.properties?.ISO_A2 || geo.properties?.ISO_A3;
-                  const fill = getCountryColor(countryCode);
+                  const countryName = geo.properties?.name;
+                  const dataLabel = GEO_NAME_TO_DATA_LABEL[countryName] || countryName;
+                  const fill = getCountryColor(dataLabel);
                   return (
                     <Geography
                       key={geo.rsmKey}
@@ -187,7 +210,7 @@ export function WorldMap({ data, height = 400 }: WorldMapProps) {
           <div key={d.label} className="flex items-center gap-1">
             <div
               className="w-3 h-3 rounded-full"
-              style={{ backgroundColor: getCountryColor(COUNTRIES_MAP[d.label] || d.label) }}
+              style={{ backgroundColor: getCountryColor(d.label) }}
             />
             <span>{d.label} ({d.value})</span>
           </div>
