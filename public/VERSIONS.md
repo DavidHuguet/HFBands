@@ -124,6 +124,26 @@
 
 ---
 
+### v0.0.6 - Pie charts par pays et legendes
+
+**Date** : 2024-12-09  
+
+#### Nouvelles fonctionnalites
+
+- [x] Affichage de pie charts sur la carte REPARTITION PAR PAYS avec la repartition des styles par pays
+- [x] Legende des styles sous la carte
+- [x] Bouton plein ecran sur la carte
+- [x] Zoom ameliore (scale: 150) sur la carte
+- [x] Colorisation du style dans le tableau Programmation
+
+#### Corrections
+
+- [x] BUG001 REPARTITION PAR PAYS - Affichage de la carte des pays des groupes selectionnes corrige
+- [x] BUG004 PROGRAMMATION - Affichage du nom de la scene en blanc et du style colore
+- [x] Correction de la structure JSX dans WorldMap.tsx
+
+---
+
 ## Statistiques du projet
 
 | Metrique | Valeur |
@@ -140,19 +160,20 @@
 
 ### Bugs connus
 
-- [ ] BUG001 REPARTITION PAR PAYS - Affichage de la carte des pays des groupes selectionnes KO
-- [ ] BUG002 CONCERTS PAR ANNEE - La legende ne se met pas a jour avec les filtres
-- [ ] BUG003 TOP 20 GROUPES - Le visuel ne se met pas a jour avec les filtres
-- [ ] BUG004 PROGRAMMATION - Afficher le nom de la scene en blanc et le nom des groupes de la couleur de leur style
+- [x] BUG001 REPARTITION PAR PAYS - Affichage de la carte des pays des groupes selectionnes KO
+- [x] BUG002 CONCERTS PAR ANNEE - La legende ne se met pas a jour avec les filtres
+- [x] BUG003 TOP 20 GROUPES - Le visuel ne se met pas a jour avec les filtres
+- [x] BUG004 PROGRAMMATION - Afficher le nom de la scene en blanc et le nom des groupes de la couleur de leur style
 
 ### Futures ameliorations
 
-- [ ] EVOL001 Connexion a la base de donnees HFBands
-- [ ] EVOL002 Algorithme de recommandation entre themes
-- [ ] EVOL003 Algorithme de recommandation entre groupes
-- [ ] EVOL004 Mode plein ecran pour les graphiques
-- [ ] EVOL005 Recherche textuelle dans les groupes
-- [ ] EVOL006 Fiches detaillees par groupe
+- [x] EVOL001 Affichage des groupes sur les pays par nombre et style
+- [ ] EVOL002 Connexion a la base de donnees HFBands
+- [ ] EVOL003 Algorithme de recommandation entre themes
+- [ ] EVOL004 Algorithme de recommandation entre groupes
+- [x] EVOL005 Mode plein ecran pour la carte REPARTITION PAR PAYS
+- [ ] EVOL006 Recherche textuelle dans les groupes
+- [ ] EVOL007 Fiches detaillees par groupe
 
 ### Idees
 

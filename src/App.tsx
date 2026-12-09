@@ -104,6 +104,26 @@ export default function App() {
     ? recos.filter((r) => style.includes(r.style1) && style.includes(r.style2))
     : recos;
 
+  // Repartition des styles par pays pour la carte
+  const countryStyleData = filteredProgramme.length > 0 ? (
+    () => {
+      const map = new Map<string, { label: string; styles: LabelValue[] }>();
+      filteredProgramme.forEach((p) => {
+        if (!map.has(p.pays)) {
+          map.set(p.pays, { label: p.pays, styles: [] });
+        }
+        const entry = map.get(p.pays)!;
+        const existing = entry.styles.find((s) => s.label === p.style);
+        if (existing) {
+          existing.value++;
+        } else {
+          entry.styles.push({ label: p.style, value: 1 });
+        }
+      });
+      return Array.from(map.values());
+    }
+  )() : repartitions?.pays.map(p => ({ label: p.label, styles: [] })) || [];
+
   // Recalculer les KPIs en fonction des filtres
   const filteredKpis: Kpis = filteredProgramme.length > 0 ? {
     nb_concerts: filteredProgramme.length,
@@ -147,7 +167,7 @@ export default function App() {
         {filteredRepartitions && (
           <div className="grid gap-4 md:grid-cols-2">
             <PieStat title="Répartition par style" data={filteredRepartitions.styles} height={260} />
-            <WorldMap data={filteredRepartitions.pays} height={300} />
+            <WorldMap data={filteredRepartitions.pays} styleData={countryStyleData} height={300} />
           </div>
         )}
 
@@ -157,7 +177,7 @@ export default function App() {
       <footer className="px-6 py-4 text-[11px] text-[#8B8B8B] border-t border-[#2A2A2A]">
         HFBands — reproduction du dashboard Superset « Hellfest — Programmation &amp; Groupes » (chartes : reprod. Superset / charte Archi-Volt).
         <br />
-        Créé par <span className="text-[#294EAA]">Archi-Volt</span> — v0.0.5 — <a href="/VERSIONS.md" className="text-[#294EAA] hover:underline">Historique des versions</a>
+        Créé par <span className="text-[#294EAA]">Archi-Volt</span> — v0.0.6 — <a href="/VERSIONS.md" className="text-[#294EAA] hover:underline">Historique des versions</a>
       </footer>
     </div>
   );
