@@ -1,1 +1,1118 @@
-{"styles":[{"label":"Hardcore","value":12},{"label":"Doom","value":9},{"label":"Metalcore","value":9},{"label":"Grindcore","value":9},{"label":"Thrash Metal","value":8},{"label":"Stoner","value":5},{"label":"Death Metal","value":5},{"label":"Black Metal","value":3}],"pays":[{"label":"Allemagne","value":12},{"label":"Royaume-Uni","value":11},{"label":"Norvège","value":11},{"label":"Suède","value":10},{"label":"USA","value":8},{"label":"France","value":8}]}
+{
+  "styles": [
+    {
+      "label": "Inconnu",
+      "value": 250
+    },
+    {
+      "label": "Hard Rock",
+      "value": 102
+    },
+    {
+      "label": "Metalcore",
+      "value": 82
+    },
+    {
+      "label": "Black Metal",
+      "value": 80
+    },
+    {
+      "label": "Death Metal",
+      "value": 71
+    },
+    {
+      "label": "Heavy Metal",
+      "value": 61
+    },
+    {
+      "label": "Thrash Metal",
+      "value": 53
+    },
+    {
+      "label": "Hardcore Punk",
+      "value": 50
+    },
+    {
+      "label": "Alternative Metal",
+      "value": 47
+    },
+    {
+      "label": "Punk Rock",
+      "value": 45
+    },
+    {
+      "label": "Stoner Rock",
+      "value": 40
+    },
+    {
+      "label": "Progressive Metal",
+      "value": 33
+    },
+    {
+      "label": "Alternative Rock",
+      "value": 28
+    },
+    {
+      "label": "Doom Metal",
+      "value": 28
+    },
+    {
+      "label": "Melodic Death Metal",
+      "value": 26
+    },
+    {
+      "label": "Sludge Metal",
+      "value": 25
+    },
+    {
+      "label": "Deathcore",
+      "value": 22
+    },
+    {
+      "label": "Grindcore",
+      "value": 22
+    },
+    {
+      "label": "Post-Hardcore",
+      "value": 21
+    },
+    {
+      "label": "Power Metal",
+      "value": 21
+    },
+    {
+      "label": "Hardcore",
+      "value": 20
+    },
+    {
+      "label": "Technical Death Metal",
+      "value": 20
+    },
+    {
+      "label": "Atmospheric Black Metal",
+      "value": 17
+    },
+    {
+      "label": "Industrial Metal",
+      "value": 16
+    },
+    {
+      "label": "Brutal Death Metal",
+      "value": 15
+    },
+    {
+      "label": "Crossover Thrash",
+      "value": 15
+    },
+    {
+      "label": "Nu Metal",
+      "value": 14
+    },
+    {
+      "label": "Stoner Metal",
+      "value": 13
+    },
+    {
+      "label": "Progressive Death Metal",
+      "value": 13
+    },
+    {
+      "label": "Folk Metal",
+      "value": 13
+    },
+    {
+      "label": "Rock",
+      "value": 13
+    },
+    {
+      "label": "Groove Metal",
+      "value": 12
+    },
+    {
+      "label": "Atmospheric Sludge Metal",
+      "value": 10
+    },
+    {
+      "label": "Melodic Hardcore",
+      "value": 10
+    },
+    {
+      "label": "Symphonic Metal",
+      "value": 9
+    },
+    {
+      "label": "Psychedelic Rock",
+      "value": 9
+    },
+    {
+      "label": "Blackened Death Metal",
+      "value": 9
+    },
+    {
+      "label": "Gothic Metal",
+      "value": 9
+    },
+    {
+      "label": "Pop Punk",
+      "value": 8
+    },
+    {
+      "label": "Post-Punk",
+      "value": 8
+    },
+    {
+      "label": "Post-Metal",
+      "value": 8
+    },
+    {
+      "label": "Melodic Black Metal",
+      "value": 8
+    },
+    {
+      "label": "Celtic Punk",
+      "value": 7
+    },
+    {
+      "label": "Avant-Garde Metal",
+      "value": 7
+    },
+    {
+      "label": "Noise Rock",
+      "value": 6
+    },
+    {
+      "label": "Progressive Metalcore",
+      "value": 6
+    },
+    {
+      "label": "Psychobilly",
+      "value": 6
+    },
+    {
+      "label": "Street Punk",
+      "value": 6
+    },
+    {
+      "label": "Goregrind",
+      "value": 6
+    },
+    {
+      "label": "Symphonic Black Metal",
+      "value": 6
+    },
+    {
+      "label": "Blackgaze",
+      "value": 5
+    },
+    {
+      "label": "Pagan Black Metal",
+      "value": 5
+    },
+    {
+      "label": "Melodic Metalcore",
+      "value": 5
+    },
+    {
+      "label": "Post-Rock",
+      "value": 5
+    },
+    {
+      "label": "Deathgrind",
+      "value": 5
+    },
+    {
+      "label": "Progressive Rock",
+      "value": 5
+    },
+    {
+      "label": "Beatdown Hardcore",
+      "value": 5
+    },
+    {
+      "label": "Rap Rock",
+      "value": 5
+    },
+    {
+      "label": "Heavy Psych",
+      "value": 5
+    },
+    {
+      "label": "Industrial Rock",
+      "value": 5
+    },
+    {
+      "label": "Oi!",
+      "value": 4
+    },
+    {
+      "label": "Industrial Black Metal",
+      "value": 4
+    },
+    {
+      "label": "Epic Doom Metal",
+      "value": 4
+    },
+    {
+      "label": "Darkwave",
+      "value": 4
+    },
+    {
+      "label": "Glam Metal",
+      "value": 4
+    },
+    {
+      "label": "Punk",
+      "value": 4
+    },
+    {
+      "label": "Metal",
+      "value": 4
+    },
+    {
+      "label": "Viking Metal",
+      "value": 4
+    },
+    {
+      "label": "Dark Folk",
+      "value": 4
+    },
+    {
+      "label": "Death Doom Metal",
+      "value": 4
+    },
+    {
+      "label": "Grunge",
+      "value": 3
+    },
+    {
+      "label": "Funeral Doom Metal",
+      "value": 3
+    },
+    {
+      "label": "Heavy Rock",
+      "value": 3
+    },
+    {
+      "label": "Blackened Thrash Metal",
+      "value": 3
+    },
+    {
+      "label": "Symphonic Power Metal",
+      "value": 3
+    },
+    {
+      "label": "Southern Rock",
+      "value": 3
+    },
+    {
+      "label": "Southern Metal",
+      "value": 3
+    },
+    {
+      "label": "Progressive Black Metal",
+      "value": 3
+    },
+    {
+      "label": "Punk Hardcore",
+      "value": 3
+    },
+    {
+      "label": "Mathcore",
+      "value": 3
+    },
+    {
+      "label": "Darksynth",
+      "value": 3
+    },
+    {
+      "label": "Crust Punk",
+      "value": 3
+    },
+    {
+      "label": "Screamo",
+      "value": 3
+    },
+    {
+      "label": "Depressive Black Metal",
+      "value": 3
+    },
+    {
+      "label": "Skate Punk",
+      "value": 3
+    },
+    {
+      "label": "Djent",
+      "value": 3
+    },
+    {
+      "label": "Garage Rock",
+      "value": 3
+    },
+    {
+      "label": "Garage Punk",
+      "value": 3
+    },
+    {
+      "label": "Indus",
+      "value": 2
+    },
+    {
+      "label": "Ska",
+      "value": 2
+    },
+    {
+      "label": "Doomgaze",
+      "value": 2
+    },
+    {
+      "label": "Progressive Power Metal",
+      "value": 2
+    },
+    {
+      "label": "War Metal",
+      "value": 2
+    },
+    {
+      "label": "Extreme Metal",
+      "value": 2
+    },
+    {
+      "label": "Progressive Sludge Metal",
+      "value": 2
+    },
+    {
+      "label": "Trance Metal",
+      "value": 2
+    },
+    {
+      "label": "Blues Rock",
+      "value": 2
+    },
+    {
+      "label": "Electronicore",
+      "value": 2
+    },
+    {
+      "label": "Drone Metal",
+      "value": 2
+    },
+    {
+      "label": "Neo-Pagan Folk",
+      "value": 2
+    },
+    {
+      "label": "Celtic Metal",
+      "value": 2
+    },
+    {
+      "label": "Speed Metal",
+      "value": 2
+    },
+    {
+      "label": "Medieval Metal",
+      "value": 2
+    },
+    {
+      "label": "Symphonic Death Metal",
+      "value": 2
+    },
+    {
+      "label": "Art Rock",
+      "value": 2
+    },
+    {
+      "label": "Black 'n' Roll",
+      "value": 2
+    },
+    {
+      "label": "Nordic Folk Music",
+      "value": 2
+    },
+    {
+      "label": "Funk Metal",
+      "value": 2
+    },
+    {
+      "label": "Hardrock",
+      "value": 2
+    },
+    {
+      "label": "Progressive Folk Metal",
+      "value": 2
+    },
+    {
+      "label": "Experimental Rock",
+      "value": 2
+    },
+    {
+      "label": "Rap Metal",
+      "value": 2
+    },
+    {
+      "label": "Extreme Progressive Metal",
+      "value": 1
+    },
+    {
+      "label": "Psyche Heavy Rock",
+      "value": 1
+    },
+    {
+      "label": "Instrumental Heavy Sounds",
+      "value": 1
+    },
+    {
+      "label": "Easycore",
+      "value": 1
+    },
+    {
+      "label": "Metallic hardcore crossover",
+      "value": 1
+    },
+    {
+      "label": "Emperial Black metal",
+      "value": 1
+    },
+    {
+      "label": "Chaotic Hardcore",
+      "value": 1
+    },
+    {
+      "label": "Trap Harch Noise",
+      "value": 1
+    },
+    {
+      "label": "Sleaze Rock",
+      "value": 1
+    },
+    {
+      "label": "Psychedelic War Metal",
+      "value": 1
+    },
+    {
+      "label": "Tribute to Bathory",
+      "value": 1
+    },
+    {
+      "label": "Thrash Death Metal",
+      "value": 1
+    },
+    {
+      "label": "Occult Black Metal",
+      "value": 1
+    },
+    {
+      "label": "Celtic Rock",
+      "value": 1
+    },
+    {
+      "label": "Satanic Death Metal",
+      "value": 1
+    },
+    {
+      "label": "Avant-garde Extreme Metal",
+      "value": 1
+    },
+    {
+      "label": "Punk Metal",
+      "value": 1
+    },
+    {
+      "label": "Pornogrind",
+      "value": 1
+    },
+    {
+      "label": "Technical Thrash Metal",
+      "value": 1
+    },
+    {
+      "label": "Noise Hardcore",
+      "value": 1
+    },
+    {
+      "label": "Neo-Medieval Folk",
+      "value": 1
+    },
+    {
+      "label": "Electronic Rock",
+      "value": 1
+    },
+    {
+      "label": "Industrial Groove Metal",
+      "value": 1
+    },
+    {
+      "label": "Rap",
+      "value": 1
+    },
+    {
+      "label": "Dark Metal",
+      "value": 1
+    },
+    {
+      "label": "Metal Indus",
+      "value": 1
+    },
+    {
+      "label": "Brutal death metal",
+      "value": 1
+    },
+    {
+      "label": "Post Hardcore",
+      "value": 1
+    },
+    {
+      "label": "Melodic Thrash Metal",
+      "value": 1
+    },
+    {
+      "label": "Powerviolence",
+      "value": 1
+    },
+    {
+      "label": "Death 'n' Roll",
+      "value": 1
+    },
+    {
+      "label": "D-Beat",
+      "value": 1
+    },
+    {
+      "label": "Melodic Death Folk Metal",
+      "value": 1
+    },
+    {
+      "label": "Art Pop",
+      "value": 1
+    },
+    {
+      "label": "Avantgarde Metal",
+      "value": 1
+    },
+    {
+      "label": "Atmospheric Metal",
+      "value": 1
+    },
+    {
+      "label": "Medieval Rock",
+      "value": 1
+    },
+    {
+      "label": "AOR",
+      "value": 1
+    },
+    {
+      "label": "The Bad Boys Of Grunge!",
+      "value": 1
+    },
+    {
+      "label": "Glam Rock",
+      "value": 1
+    },
+    {
+      "label": "Southern Black Metal",
+      "value": 1
+    },
+    {
+      "label": "Gypsy Punk",
+      "value": 1
+    },
+    {
+      "label": "Dark Rock",
+      "value": 1
+    },
+    {
+      "label": "Rock Opera",
+      "value": 1
+    },
+    {
+      "label": "Pagan Metal",
+      "value": 1
+    },
+    {
+      "label": "Electro-Industrial",
+      "value": 1
+    },
+    {
+      "label": "Nihilistic Black Metal",
+      "value": 1
+    },
+    {
+      "label": "Blackened Viking Heavy Metal",
+      "value": 1
+    },
+    {
+      "label": "Industrial Hip Hop",
+      "value": 1
+    },
+    {
+      "label": "Avant-Garde Electronic Metal",
+      "value": 1
+    },
+    {
+      "label": "e) (Punk Rock",
+      "value": 1
+    },
+    {
+      "label": "Heavy Speed",
+      "value": 1
+    },
+    {
+      "label": "Classic Hard Rock",
+      "value": 1
+    },
+    {
+      "label": "Rock & Roll",
+      "value": 1
+    },
+    {
+      "label": "Punk Rock Alternatif",
+      "value": 1
+    },
+    {
+      "label": "Crack Rock Steady",
+      "value": 1
+    },
+    {
+      "label": "Medieval Folk",
+      "value": 1
+    },
+    {
+      "label": "Stoner Sludge",
+      "value": 1
+    },
+    {
+      "label": "Pop Rap",
+      "value": 1
+    },
+    {
+      "label": "Avant-Prog",
+      "value": 1
+    },
+    {
+      "label": "Gothic Country",
+      "value": 1
+    },
+    {
+      "label": "Blackened Deathcore",
+      "value": 1
+    },
+    {
+      "label": "Blackened Speed Metal",
+      "value": 1
+    },
+    {
+      "label": "Horror punk",
+      "value": 1
+    },
+    {
+      "label": "Rock Alternatif",
+      "value": 1
+    },
+    {
+      "label": "Melodic Deathcore",
+      "value": 1
+    },
+    {
+      "label": "Noise Black Metal",
+      "value": 1
+    },
+    {
+      "label": "EBM",
+      "value": 1
+    },
+    {
+      "label": "Brutal Black Metal Pagan",
+      "value": 1
+    },
+    {
+      "label": "Post-Black Metal",
+      "value": 1
+    },
+    {
+      "label": "Stoner Doom",
+      "value": 1
+    },
+    {
+      "label": "Psychedelic Black Metal",
+      "value": 1
+    },
+    {
+      "label": "Post Metal",
+      "value": 1
+    },
+    {
+      "label": "Synthpop",
+      "value": 1
+    },
+    {
+      "label": "Experimental Funk Metal",
+      "value": 1
+    },
+    {
+      "label": "Heavy Hardcore",
+      "value": 1
+    },
+    {
+      "label": "Progressive Post-Metal",
+      "value": 1
+    },
+    {
+      "label": "Cyberpunk",
+      "value": 1
+    },
+    {
+      "label": "Heady Psych",
+      "value": 1
+    },
+    {
+      "label": "Avant-Garde Black Metal",
+      "value": 1
+    },
+    {
+      "label": "Post-Grunge",
+      "value": 1
+    },
+    {
+      "label": "Symphonic Deathcore",
+      "value": 1
+    },
+    {
+      "label": "Abyssal Death Metal",
+      "value": 1
+    },
+    {
+      "label": "Rock 'n' Roll",
+      "value": 1
+    },
+    {
+      "label": "World Metal",
+      "value": 1
+    },
+    {
+      "label": "Folk Punk",
+      "value": 1
+    },
+    {
+      "label": "DreamSludge",
+      "value": 1
+    },
+    {
+      "label": "Short Sharp Shock) (Crossover Thrash",
+      "value": 1
+    },
+    {
+      "label": "Math Metal Progressif",
+      "value": 1
+    },
+    {
+      "label": "Occitan Folk Rock",
+      "value": 1
+    },
+    {
+      "label": "Fast thrashcore",
+      "value": 1
+    },
+    {
+      "label": "Hip Hop",
+      "value": 1
+    },
+    {
+      "label": "Aggrotech",
+      "value": 1
+    },
+    {
+      "label": "Symphonic Rock",
+      "value": 1
+    },
+    {
+      "label": "Punk Power Rock",
+      "value": 1
+    },
+    {
+      "label": "Electro",
+      "value": 1
+    },
+    {
+      "label": "Deathrock",
+      "value": 1
+    },
+    {
+      "label": "Punk Rock Folk",
+      "value": 1
+    },
+    {
+      "label": "Occult Rock",
+      "value": 1
+    },
+    {
+      "label": "Hardcore Metal Legend",
+      "value": 1
+    },
+    {
+      "label": "Folk Rock",
+      "value": 1
+    },
+    {
+      "label": "Funk Rock",
+      "value": 1
+    },
+    {
+      "label": "Ska Punk",
+      "value": 1
+    },
+    {
+      "label": "Cyber Metal",
+      "value": 1
+    },
+    {
+      "label": "Big Beat",
+      "value": 1
+    },
+    {
+      "label": "Blackened Screamo Violence.",
+      "value": 1
+    },
+    {
+      "label": "Gothic Rock",
+      "value": 1
+    },
+    {
+      "label": "Monochromatic Punk of Death",
+      "value": 1
+    },
+    {
+      "label": "Symphonic Folk Metal",
+      "value": 1
+    },
+    {
+      "label": "Satanic Doo Wop",
+      "value": 1
+    },
+    {
+      "label": "Rock n Roll",
+      "value": 1
+    },
+    {
+      "label": "Dissonant Death Metal",
+      "value": 1
+    },
+    {
+      "label": "Parody Metal",
+      "value": 1
+    },
+    {
+      "label": "Progressive Thrash Metal",
+      "value": 1
+    },
+    {
+      "label": "Thrashcore",
+      "value": 1
+    },
+    {
+      "label": "Black Death Metal",
+      "value": 1
+    },
+    {
+      "label": "Noise Metal",
+      "value": 1
+    },
+    {
+      "label": "Doom",
+      "value": 1
+    },
+    {
+      "label": "Straight Edge Metalcore",
+      "value": 1
+    },
+    {
+      "label": "Neoclassical Metal",
+      "value": 1
+    },
+    {
+      "label": "Emo Violence",
+      "value": 1
+    }
+  ],
+  "pays": [
+    {
+      "label": "États-Unis",
+      "value": 604
+    },
+    {
+      "label": "France",
+      "value": 329
+    },
+    {
+      "label": "Inconnu",
+      "value": 231
+    },
+    {
+      "label": "Suède",
+      "value": 107
+    },
+    {
+      "label": "Allemagne",
+      "value": 89
+    },
+    {
+      "label": "Norvège",
+      "value": 66
+    },
+    {
+      "label": "Canada",
+      "value": 41
+    },
+    {
+      "label": "Pays-Bas",
+      "value": 38
+    },
+    {
+      "label": "Suisse",
+      "value": 30
+    },
+    {
+      "label": "Australie",
+      "value": 30
+    },
+    {
+      "label": "Belgique",
+      "value": 26
+    },
+    {
+      "label": "Italie",
+      "value": 25
+    },
+    {
+      "label": "Danemark",
+      "value": 14
+    },
+    {
+      "label": "Grèce",
+      "value": 11
+    },
+    {
+      "label": "Japon",
+      "value": 11
+    },
+    {
+      "label": "Espagne",
+      "value": 10
+    },
+    {
+      "label": "Brésil",
+      "value": 9
+    },
+    {
+      "label": "Pologne",
+      "value": 9
+    },
+    {
+      "label": "Autriche",
+      "value": 7
+    },
+    {
+      "label": "Islande",
+      "value": 6
+    },
+    {
+      "label": "Irlande",
+      "value": 6
+    },
+    {
+      "label": "Ukraine",
+      "value": 3
+    },
+    {
+      "label": "Nouvelle-Zélande",
+      "value": 3
+    },
+    {
+      "label": "Portugal",
+      "value": 3
+    },
+    {
+      "label": "Mexique",
+      "value": 3
+    },
+    {
+      "label": "Roumanie",
+      "value": 3
+    },
+    {
+      "label": "Hongrie",
+      "value": 3
+    },
+    {
+      "label": "Îles Féroé",
+      "value": 2
+    },
+    {
+      "label": "Singapour",
+      "value": 2
+    },
+    {
+      "label": "Israël",
+      "value": 2
+    },
+    {
+      "label": "Mongolie",
+      "value": 2
+    },
+    {
+      "label": "Lituanie",
+      "value": 1
+    },
+    {
+      "label": "Inde",
+      "value": 1
+    },
+    {
+      "label": "Luxembourg",
+      "value": 1
+    },
+    {
+      "label": "Jordanie",
+      "value": 1
+    },
+    {
+      "label": "Colombie",
+      "value": 1
+    },
+    {
+      "label": "Tunisie",
+      "value": 1
+    },
+    {
+      "label": "Andorre",
+      "value": 1
+    },
+    {
+      "label": "Chili",
+      "value": 1
+    },
+    {
+      "label": "Afrique du Sud",
+      "value": 1
+    },
+    {
+      "label": "Turquie",
+      "value": 1
+    },
+    {
+      "label": "Argentine",
+      "value": 1
+    },
+    {
+      "label": "Lettonie",
+      "value": 1
+    },
+    {
+      "label": "Malte",
+      "value": 1
+    },
+    {
+      "label": "Croatie",
+      "value": 1
+    }
+  ]
+}

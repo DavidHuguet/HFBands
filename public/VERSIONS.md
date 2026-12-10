@@ -144,6 +144,54 @@
 
 ---
 
+### v0.0.7 - Connexion PostgreSQL et architecture JSON locale
+
+**Date** : 2024-12-10  
+
+#### Nouvelle architecture
+
+- [x] **Script Python `generate_data.py`** : Récupère les données directement depuis PostgreSQL et génère les fichiers JSON
+- [x] **3 scripts Bash distincts** :
+  - `load-data.sh` : Charge les données depuis PostgreSQL vers `public/data/`
+  - `start-dashboard.sh` : Démarre le serveur de développement Vite
+  - `test.sh` : Exécute `load-data.sh` + `start-dashboard.sh` pour un test complet
+- [x] **Architecture découplée** : Dashboard charge uniquement les fichiers JSON locaux, pas de connexion directe à la base
+
+#### Données réelles
+
+- [x] **1 739 groupes** chargés depuis la base PostgreSQL
+- [x] **3 076 concerts** avec dates, scènes, styles et pays
+- [x] **63 451 recommandations** depuis la vue `hfbands_view_bandrecommandation`
+- [x] **233 styles musicaux** uniques
+- [x] **45 pays** représentés
+- [x] **6 scènes** du Hellfest (Mainstage 1, Mainstage 2, Warzone, Valley, Temple, Altar)
+
+#### Génération des fichiers JSON
+
+- [x] `programmation.json` : 3 076 entrées de concerts
+- [x] `recommandations.json` : 63 451 relations entre groupes
+- [x] `kpis.json` : Indicateurs avec champs compatibles frontend (`nb_concerts`, `nb_groupes`, `nb_scenes`)
+- [x] `repartitions.json` : Répartition par styles (233) et pays (45)
+- [x] `top-groupes.json` : Top 20 groupes les plus fréquents
+- [x] `styles.json` : Liste complète des 233 styles
+- [x] `concerts-annee.json` : Répartition temporelle des concerts
+- [x] `concerts-jour.json` : Répartition par jour (Vendredi, Samedi, Dimanche)
+- [x] `charge-scenes.json` : Charge des 6 scènes par heure
+- [x] `mode.json` : Mode "production"
+
+#### Corrections de bugs
+
+- [x] **BUG005** : Gestion des NULL dans les styles via `COALESCE(style, 'Inconnu')` pour éviter `colorFor: label is undefined`
+- [x] **BUG006** : Correction des noms de champs dans `kpis.json` pour correspondre à l'interface TypeScript
+- [x] **BUG007** : Génération de tous les fichiers JSON manquants (charge-scenes, concerts-jour, mode)
+
+#### Scripts de déploiement
+
+- [x] `deploy.sh` mis à jour pour utiliser `load-data.sh` au lieu de `build-data.mjs`
+- [x] Suppression de la dépendance à `scripts/build-data.mjs`
+
+---
+
 ## Statistiques du projet
 
 | Metrique | Valeur |

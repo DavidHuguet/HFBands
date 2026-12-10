@@ -1,1 +1,82 @@
-[{"label":"Frost Monolith","value":4},{"label":"Thunder Monolith","value":4},{"label":"Hollow Tempest","value":3},{"label":"Iron Tempest","value":3},{"label":"Grim Cathedral","value":2},{"label":"Abyssal Cathedral","value":2},{"label":"Solar Gauntlet","value":2},{"label":"Hollow Vortex","value":2},{"label":"Hollow Legion","value":2},{"label":"Thunder Tempest","value":2},{"label":"Abyssal Requiem","value":2},{"label":"Crimson Tempest","value":2},{"label":"Void Serpent","value":2},{"label":"Void Gauntlet","value":2},{"label":"Solar Ember","value":2},{"label":"Ashen Dominion","value":1},{"label":"Grim Serpent","value":1},{"label":"Crimson Ember","value":1},{"label":"Grim Vortex","value":1},{"label":"Thunder Dominion","value":1}]
+[
+  {
+    "label": "Opeth",
+    "value": 8
+  },
+  {
+    "label": "Hatebreed",
+    "value": 8
+  },
+  {
+    "label": "Megadeth",
+    "value": 8
+  },
+  {
+    "label": "Walls Of Jericho",
+    "value": 8
+  },
+  {
+    "label": "Agnostic Front",
+    "value": 7
+  },
+  {
+    "label": "Cradle Of Filth",
+    "value": 7
+  },
+  {
+    "label": "Korn",
+    "value": 7
+  },
+  {
+    "label": "Behemoth",
+    "value": 7
+  },
+  {
+    "label": "Enslaved",
+    "value": 7
+  },
+  {
+    "label": "Napalm Death",
+    "value": 7
+  },
+  {
+    "label": "Slayer",
+    "value": 7
+  },
+  {
+    "label": "Airbourne",
+    "value": 7
+  },
+  {
+    "label": "Clutch",
+    "value": 7
+  },
+  {
+    "label": "Terror",
+    "value": 7
+  },
+  {
+    "label": "Gojira",
+    "value": 6
+  },
+  {
+    "label": "Madball",
+    "value": 6
+  },
+  {
+    "label": "Obituary",
+    "value": 6
+  },
+  {
+    "label": "Satyricon",
+    "value": 6
+  },
+  {
+    "label": "The Black Dahlia Murder",
+    "value": 6
+  },
+  {
+    "label": "Converge",
+    "value": 6
+  }
+]

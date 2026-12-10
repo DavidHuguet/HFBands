@@ -30,16 +30,29 @@ HFBands est une application web conçue pour visualiser et analyser les données
 ### Installation
 
 ```bash
-# Installer les dépendances
+# Installer les dépendances Node.js
 npm install
 
-# Générer les données (mode démo si pas de base de données)
-npm run build
+# Installer les dépendances Python (pour le chargement des données)
+pip install psycopg2-binary
+```
 
-# Lancer en local (développement)
-npm run dev
+### Exécution locale
 
-# Build pour production
+```bash
+# Charger les données depuis PostgreSQL vers public/data/
+./load-data.sh
+
+# Démarrer le serveur de développement
+./start-dashboard.sh
+
+# Ou exécuter tout en une fois (charge les données + démarre le dashboard)
+./test.sh
+```
+
+### Build pour production
+
+```bash
 npm run build
 ```
 
@@ -136,16 +149,19 @@ HFBands/
 │       ├── WorldMap.tsx    # Carte du monde
 │       └── ProgramTable.tsx # Tableau de programmation
 ├── public/
-│   └── data/              # Données JSON (générées par build-data.mjs)
-├── scripts/
-│   └── build-data.mjs     # Génération des données
+│   └── data/              # Données JSON (générées par generate_data.py)
+├── data-preparation/
+│   ├── generate_data.py   # Génération des données depuis PostgreSQL
+│   └── db_config.py       # Configuration de la base de données
+├── load-data.sh           # Charge les données depuis PostgreSQL
+├── start-dashboard.sh     # Démarre le serveur Vite
+├── test.sh                # Exécute load-data + start-dashboard
+├── deploy.sh              # Déploie sur Scaleway S3
 ├── package.json
 ├── tsconfig.json
 ├── vite.config.ts
 ├── tailwind.config.cjs
-├── postcss.config.cjs
-├── deploy.sh             # Script de déploiement
-└── README.md
+└── postcss.config.cjs
 ```
 
 ---
@@ -154,48 +170,63 @@ HFBands/
 
 ### Sources
 
+- **Mode production** : Données réelles depuis une base **PostgreSQL** (1 739 groupes, 3 076 concerts)
 - **Mode démo** : Données fictives générées automatiquement (60 groupes, concerts sur 7 années)
-- **Mode base de données** : Connexion à une base PostgreSQL (si `DATABASE_URL` est défini)
 
-### Génération
+### Architecture
 
-Les données sont générées par `scripts/build-data.mjs` et stockées dans `public/data/` :
+Le dashboard **ne se connecte pas directement à la base de données**. Il charge uniquement les fichiers JSON locaux depuis `public/data/`.
 
-- `kpis.json` – Indicateurs clés
-- `mode.json` – Mode (demo ou database)
-- `concerts-jour.json` – Concerts par jour
+### Génération des données
+
+Les données sont récupérées depuis PostgreSQL par le script Python `data-preparation/generate_data.py` et stockées dans `public/data/` :
+
+- `kpis.json` – Indicateurs clés (nb_concerts: 3076, nb_groupes: 1739, nb_scenes: 6)
+- `mode.json` – Mode (demo ou production)
+- `concerts-jour.json` – Concerts par jour (Vendredi, Samedi, Dimanche)
 - `concerts-annee.json` – Concerts par année
-- `top-groupes.json` – Top 20 groupes
-- `repartitions.json` – Répartitions (styles, pays, notoriété)
-- `charge-scenes.json` – Charge des scènes
-- `styles.json` – Hiérarchie des styles
-- `recommandations.json` – Recommandations de groupes
-- `programmation.json` – Programmation complète
+- `top-groupes.json` – Top 20 groupes les plus fréquents
+- `repartitions.json` – Répartitions (233 styles, 45 pays)
+- `charge-scenes.json` – Charge des 6 scènes par heure
+- `styles.json` – Liste des 233 styles musicaux
+- `recommandations.json` – 63 451 recommandations de groupes
+- `programmation.json` – Programmation complète (3 076 concerts)
 
 ### Exécution
 
 ```bash
-# Générer les données (automatique lors du build)
-node scripts/build-data.mjs
+# Charger les données depuis PostgreSQL (nécessite db_config.py)
+./load-data.sh
 
-# Avec une base de données PostgreSQL
-DATABASE_URL="postgresql://user:pass@host:port/db" node scripts/build-data.mjs
+# ou directement
+python3 data-preparation/generate_data.py
+```
+
+### Configuration de la base de données
+
+Créez un fichier `data-preparation/db_config.py` avec vos identifiants :
+
+```python
+DB_CONFIG = {
+    'host': 'votre-serveur',
+    'database': 'hfbands',
+    'user': 'votre-utilisateur',
+    'password': 'votre-mot-de-passe',
+    'port': 5432
+}
 ```
 
 ---
 
 ## 🎵 **Styles Musicaux**
 
-Les styles disponibles dans les données :
+**233 styles** disponibles dans les données, dont :
 
-- Black Metal
-- Death Metal
-- Thrash Metal
-- Hardcore
-- Metalcore
-- Doom
-- Stoner
-- Grindcore
+- **Top 10** : Hard Rock (102 groupes), Metalcore (82), Black Metal (80), Death Metal (71), Heavy Metal (61), Thrash Metal (53), Hardcore Punk (50), Alternative Metal (47), Punk Rock (45), Progressive Metal (43)
+- **Autres notables** : Doom Metal, Stoner Rock, Power Metal, Folk Metal, Industrial Metal, Nu Metal, Gothic Metal, Symphonic Metal
+- **Variantes** : Technical Death Metal, Melodic Death Metal, Blackened Death Metal, etc.
+
+Consultez `public/data/styles.json` pour la liste complète.
 
 ---
 

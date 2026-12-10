@@ -1,1 +1,14 @@
-[{"label":"2026-06-18","value":13},{"label":"2026-06-19","value":13},{"label":"2026-06-20","value":13},{"label":"2026-06-21","value":13}]
+[
+  {
+    "label": "Vendredi",
+    "value": 980
+  },
+  {
+    "label": "Samedi",
+    "value": 1132
+  },
+  {
+    "label": "Dimanche",
+    "value": 964
+  }
+]

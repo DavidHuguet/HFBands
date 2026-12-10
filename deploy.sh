@@ -119,10 +119,10 @@ if [ "$VERSION" = "all" ]; then
     # Exécuter chaque étape du build séparément pour de meilleurs messages d'erreur
     echo "🔨 Exécution du build..."
     
-    # Étape 1: Générer les données
-    echo "   - Génération des données..."
-    if ! node scripts/build-data.mjs; then
-        echo "❌ ERREUR: La génération des données a échoué."
+    # Étape 1: Générer les données depuis PostgreSQL
+    echo "   - Chargement des données depuis PostgreSQL..."
+    if ! ./load-data.sh; then
+        echo "❌ ERREUR: Le chargement des données a échoué."
         exit 1
     fi
     

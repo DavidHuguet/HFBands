@@ -1,1 +1,1400 @@
-[{"id_style":1,"style":"Death Metal","style_parent":null,"nb_groupes":5},{"id_style":2,"style":"Black Metal","style_parent":null,"nb_groupes":3},{"id_style":3,"style":"Thrash Metal","style_parent":null,"nb_groupes":8},{"id_style":4,"style":"Hardcore","style_parent":null,"nb_groupes":12},{"id_style":5,"style":"Metalcore","style_parent":null,"nb_groupes":9},{"id_style":6,"style":"Doom","style_parent":null,"nb_groupes":9},{"id_style":7,"style":"Stoner","style_parent":null,"nb_groupes":5},{"id_style":8,"style":"Grindcore","style_parent":null,"nb_groupes":9}]
+[
+  {
+    "id_style": 1,
+    "style": "Inconnu",
+    "style_parent": null,
+    "nb_groupes": 250
+  },
+  {
+    "id_style": 2,
+    "style": "Hard Rock",
+    "style_parent": null,
+    "nb_groupes": 102
+  },
+  {
+    "id_style": 3,
+    "style": "Metalcore",
+    "style_parent": null,
+    "nb_groupes": 82
+  },
+  {
+    "id_style": 4,
+    "style": "Black Metal",
+    "style_parent": null,
+    "nb_groupes": 80
+  },
+  {
+    "id_style": 5,
+    "style": "Death Metal",
+    "style_parent": null,
+    "nb_groupes": 71
+  },
+  {
+    "id_style": 6,
+    "style": "Heavy Metal",
+    "style_parent": null,
+    "nb_groupes": 61
+  },
+  {
+    "id_style": 7,
+    "style": "Thrash Metal",
+    "style_parent": null,
+    "nb_groupes": 53
+  },
+  {
+    "id_style": 8,
+    "style": "Hardcore Punk",
+    "style_parent": null,
+    "nb_groupes": 50
+  },
+  {
+    "id_style": 9,
+    "style": "Alternative Metal",
+    "style_parent": null,
+    "nb_groupes": 47
+  },
+  {
+    "id_style": 10,
+    "style": "Punk Rock",
+    "style_parent": null,
+    "nb_groupes": 45
+  },
+  {
+    "id_style": 11,
+    "style": "Stoner Rock",
+    "style_parent": null,
+    "nb_groupes": 40
+  },
+  {
+    "id_style": 12,
+    "style": "Progressive Metal",
+    "style_parent": null,
+    "nb_groupes": 33
+  },
+  {
+    "id_style": 13,
+    "style": "Alternative Rock",
+    "style_parent": null,
+    "nb_groupes": 28
+  },
+  {
+    "id_style": 14,
+    "style": "Doom Metal",
+    "style_parent": null,
+    "nb_groupes": 28
+  },
+  {
+    "id_style": 15,
+    "style": "Melodic Death Metal",
+    "style_parent": null,
+    "nb_groupes": 26
+  },
+  {
+    "id_style": 16,
+    "style": "Sludge Metal",
+    "style_parent": null,
+    "nb_groupes": 25
+  },
+  {
+    "id_style": 17,
+    "style": "Deathcore",
+    "style_parent": null,
+    "nb_groupes": 22
+  },
+  {
+    "id_style": 18,
+    "style": "Grindcore",
+    "style_parent": null,
+    "nb_groupes": 22
+  },
+  {
+    "id_style": 19,
+    "style": "Post-Hardcore",
+    "style_parent": null,
+    "nb_groupes": 21
+  },
+  {
+    "id_style": 20,
+    "style": "Power Metal",
+    "style_parent": null,
+    "nb_groupes": 21
+  },
+  {
+    "id_style": 21,
+    "style": "Hardcore",
+    "style_parent": null,
+    "nb_groupes": 20
+  },
+  {
+    "id_style": 22,
+    "style": "Technical Death Metal",
+    "style_parent": null,
+    "nb_groupes": 20
+  },
+  {
+    "id_style": 23,
+    "style": "Atmospheric Black Metal",
+    "style_parent": null,
+    "nb_groupes": 17
+  },
+  {
+    "id_style": 24,
+    "style": "Industrial Metal",
+    "style_parent": null,
+    "nb_groupes": 16
+  },
+  {
+    "id_style": 25,
+    "style": "Brutal Death Metal",
+    "style_parent": null,
+    "nb_groupes": 15
+  },
+  {
+    "id_style": 26,
+    "style": "Crossover Thrash",
+    "style_parent": null,
+    "nb_groupes": 15
+  },
+  {
+    "id_style": 27,
+    "style": "Nu Metal",
+    "style_parent": null,
+    "nb_groupes": 14
+  },
+  {
+    "id_style": 28,
+    "style": "Stoner Metal",
+    "style_parent": null,
+    "nb_groupes": 13
+  },
+  {
+    "id_style": 29,
+    "style": "Progressive Death Metal",
+    "style_parent": null,
+    "nb_groupes": 13
+  },
+  {
+    "id_style": 30,
+    "style": "Folk Metal",
+    "style_parent": null,
+    "nb_groupes": 13
+  },
+  {
+    "id_style": 31,
+    "style": "Rock",
+    "style_parent": null,
+    "nb_groupes": 13
+  },
+  {
+    "id_style": 32,
+    "style": "Groove Metal",
+    "style_parent": null,
+    "nb_groupes": 12
+  },
+  {
+    "id_style": 33,
+    "style": "Atmospheric Sludge Metal",
+    "style_parent": null,
+    "nb_groupes": 10
+  },
+  {
+    "id_style": 34,
+    "style": "Melodic Hardcore",
+    "style_parent": null,
+    "nb_groupes": 10
+  },
+  {
+    "id_style": 35,
+    "style": "Symphonic Metal",
+    "style_parent": null,
+    "nb_groupes": 9
+  },
+  {
+    "id_style": 36,
+    "style": "Psychedelic Rock",
+    "style_parent": null,
+    "nb_groupes": 9
+  },
+  {
+    "id_style": 37,
+    "style": "Blackened Death Metal",
+    "style_parent": null,
+    "nb_groupes": 9
+  },
+  {
+    "id_style": 38,
+    "style": "Gothic Metal",
+    "style_parent": null,
+    "nb_groupes": 9
+  },
+  {
+    "id_style": 39,
+    "style": "Pop Punk",
+    "style_parent": null,
+    "nb_groupes": 8
+  },
+  {
+    "id_style": 40,
+    "style": "Post-Punk",
+    "style_parent": null,
+    "nb_groupes": 8
+  },
+  {
+    "id_style": 41,
+    "style": "Post-Metal",
+    "style_parent": null,
+    "nb_groupes": 8
+  },
+  {
+    "id_style": 42,
+    "style": "Melodic Black Metal",
+    "style_parent": null,
+    "nb_groupes": 8
+  },
+  {
+    "id_style": 43,
+    "style": "Celtic Punk",
+    "style_parent": null,
+    "nb_groupes": 7
+  },
+  {
+    "id_style": 44,
+    "style": "Avant-Garde Metal",
+    "style_parent": null,
+    "nb_groupes": 7
+  },
+  {
+    "id_style": 45,
+    "style": "Noise Rock",
+    "style_parent": null,
+    "nb_groupes": 6
+  },
+  {
+    "id_style": 46,
+    "style": "Progressive Metalcore",
+    "style_parent": null,
+    "nb_groupes": 6
+  },
+  {
+    "id_style": 47,
+    "style": "Psychobilly",
+    "style_parent": null,
+    "nb_groupes": 6
+  },
+  {
+    "id_style": 48,
+    "style": "Street Punk",
+    "style_parent": null,
+    "nb_groupes": 6
+  },
+  {
+    "id_style": 49,
+    "style": "Goregrind",
+    "style_parent": null,
+    "nb_groupes": 6
+  },
+  {
+    "id_style": 50,
+    "style": "Symphonic Black Metal",
+    "style_parent": null,
+    "nb_groupes": 6
+  },
+  {
+    "id_style": 51,
+    "style": "Blackgaze",
+    "style_parent": null,
+    "nb_groupes": 5
+  },
+  {
+    "id_style": 52,
+    "style": "Pagan Black Metal",
+    "style_parent": null,
+    "nb_groupes": 5
+  },
+  {
+    "id_style": 53,
+    "style": "Melodic Metalcore",
+    "style_parent": null,
+    "nb_groupes": 5
+  },
+  {
+    "id_style": 54,
+    "style": "Post-Rock",
+    "style_parent": null,
+    "nb_groupes": 5
+  },
+  {
+    "id_style": 55,
+    "style": "Deathgrind",
+    "style_parent": null,
+    "nb_groupes": 5
+  },
+  {
+    "id_style": 56,
+    "style": "Progressive Rock",
+    "style_parent": null,
+    "nb_groupes": 5
+  },
+  {
+    "id_style": 57,
+    "style": "Beatdown Hardcore",
+    "style_parent": null,
+    "nb_groupes": 5
+  },
+  {
+    "id_style": 58,
+    "style": "Rap Rock",
+    "style_parent": null,
+    "nb_groupes": 5
+  },
+  {
+    "id_style": 59,
+    "style": "Heavy Psych",
+    "style_parent": null,
+    "nb_groupes": 5
+  },
+  {
+    "id_style": 60,
+    "style": "Industrial Rock",
+    "style_parent": null,
+    "nb_groupes": 5
+  },
+  {
+    "id_style": 61,
+    "style": "Oi!",
+    "style_parent": null,
+    "nb_groupes": 4
+  },
+  {
+    "id_style": 62,
+    "style": "Industrial Black Metal",
+    "style_parent": null,
+    "nb_groupes": 4
+  },
+  {
+    "id_style": 63,
+    "style": "Epic Doom Metal",
+    "style_parent": null,
+    "nb_groupes": 4
+  },
+  {
+    "id_style": 64,
+    "style": "Darkwave",
+    "style_parent": null,
+    "nb_groupes": 4
+  },
+  {
+    "id_style": 65,
+    "style": "Glam Metal",
+    "style_parent": null,
+    "nb_groupes": 4
+  },
+  {
+    "id_style": 66,
+    "style": "Punk",
+    "style_parent": null,
+    "nb_groupes": 4
+  },
+  {
+    "id_style": 67,
+    "style": "Metal",
+    "style_parent": null,
+    "nb_groupes": 4
+  },
+  {
+    "id_style": 68,
+    "style": "Viking Metal",
+    "style_parent": null,
+    "nb_groupes": 4
+  },
+  {
+    "id_style": 69,
+    "style": "Dark Folk",
+    "style_parent": null,
+    "nb_groupes": 4
+  },
+  {
+    "id_style": 70,
+    "style": "Death Doom Metal",
+    "style_parent": null,
+    "nb_groupes": 4
+  },
+  {
+    "id_style": 71,
+    "style": "Grunge",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 72,
+    "style": "Funeral Doom Metal",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 73,
+    "style": "Heavy Rock",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 74,
+    "style": "Blackened Thrash Metal",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 75,
+    "style": "Symphonic Power Metal",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 76,
+    "style": "Southern Rock",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 77,
+    "style": "Southern Metal",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 78,
+    "style": "Progressive Black Metal",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 79,
+    "style": "Punk Hardcore",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 80,
+    "style": "Mathcore",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 81,
+    "style": "Darksynth",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 82,
+    "style": "Crust Punk",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 83,
+    "style": "Screamo",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 84,
+    "style": "Depressive Black Metal",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 85,
+    "style": "Skate Punk",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 86,
+    "style": "Djent",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 87,
+    "style": "Garage Rock",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 88,
+    "style": "Garage Punk",
+    "style_parent": null,
+    "nb_groupes": 3
+  },
+  {
+    "id_style": 89,
+    "style": "Indus",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 90,
+    "style": "Ska",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 91,
+    "style": "Doomgaze",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 92,
+    "style": "Progressive Power Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 93,
+    "style": "War Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 94,
+    "style": "Extreme Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 95,
+    "style": "Progressive Sludge Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 96,
+    "style": "Trance Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 97,
+    "style": "Blues Rock",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 98,
+    "style": "Electronicore",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 99,
+    "style": "Drone Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 100,
+    "style": "Neo-Pagan Folk",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 101,
+    "style": "Celtic Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 102,
+    "style": "Speed Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 103,
+    "style": "Medieval Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 104,
+    "style": "Symphonic Death Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 105,
+    "style": "Art Rock",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 106,
+    "style": "Black 'n' Roll",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 107,
+    "style": "Nordic Folk Music",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 108,
+    "style": "Funk Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 109,
+    "style": "Hardrock",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 110,
+    "style": "Progressive Folk Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 111,
+    "style": "Experimental Rock",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 112,
+    "style": "Rap Metal",
+    "style_parent": null,
+    "nb_groupes": 2
+  },
+  {
+    "id_style": 113,
+    "style": "Extreme Progressive Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 114,
+    "style": "Psyche Heavy Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 115,
+    "style": "Instrumental Heavy Sounds",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 116,
+    "style": "Easycore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 117,
+    "style": "Metallic hardcore crossover",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 118,
+    "style": "Emperial Black metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 119,
+    "style": "Chaotic Hardcore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 120,
+    "style": "Trap Harch Noise",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 121,
+    "style": "Sleaze Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 122,
+    "style": "Psychedelic War Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 123,
+    "style": "Tribute to Bathory",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 124,
+    "style": "Thrash Death Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 125,
+    "style": "Occult Black Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 126,
+    "style": "Celtic Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 127,
+    "style": "Satanic Death Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 128,
+    "style": "Avant-garde Extreme Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 129,
+    "style": "Punk Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 130,
+    "style": "Pornogrind",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 131,
+    "style": "Technical Thrash Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 132,
+    "style": "Noise Hardcore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 133,
+    "style": "Neo-Medieval Folk",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 134,
+    "style": "Electronic Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 135,
+    "style": "Industrial Groove Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 136,
+    "style": "Rap",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 137,
+    "style": "Dark Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 138,
+    "style": "Metal Indus",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 139,
+    "style": "Brutal death metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 140,
+    "style": "Post Hardcore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 141,
+    "style": "Melodic Thrash Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 142,
+    "style": "Powerviolence",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 143,
+    "style": "Death 'n' Roll",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 144,
+    "style": "D-Beat",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 145,
+    "style": "Melodic Death Folk Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 146,
+    "style": "Art Pop",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 147,
+    "style": "Avantgarde Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 148,
+    "style": "Atmospheric Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 149,
+    "style": "Medieval Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 150,
+    "style": "AOR",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 151,
+    "style": "The Bad Boys Of Grunge!",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 152,
+    "style": "Glam Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 153,
+    "style": "Southern Black Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 154,
+    "style": "Gypsy Punk",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 155,
+    "style": "Dark Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 156,
+    "style": "Rock Opera",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 157,
+    "style": "Pagan Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 158,
+    "style": "Electro-Industrial",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 159,
+    "style": "Nihilistic Black Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 160,
+    "style": "Blackened Viking Heavy Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 161,
+    "style": "Industrial Hip Hop",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 162,
+    "style": "Avant-Garde Electronic Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 163,
+    "style": "e) (Punk Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 164,
+    "style": "Heavy Speed",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 165,
+    "style": "Classic Hard Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 166,
+    "style": "Rock & Roll",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 167,
+    "style": "Punk Rock Alternatif",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 168,
+    "style": "Crack Rock Steady",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 169,
+    "style": "Medieval Folk",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 170,
+    "style": "Stoner Sludge",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 171,
+    "style": "Pop Rap",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 172,
+    "style": "Avant-Prog",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 173,
+    "style": "Gothic Country",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 174,
+    "style": "Blackened Deathcore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 175,
+    "style": "Blackened Speed Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 176,
+    "style": "Horror punk",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 177,
+    "style": "Rock Alternatif",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 178,
+    "style": "Melodic Deathcore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 179,
+    "style": "Noise Black Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 180,
+    "style": "EBM",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 181,
+    "style": "Brutal Black Metal Pagan",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 182,
+    "style": "Post-Black Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 183,
+    "style": "Stoner Doom",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 184,
+    "style": "Psychedelic Black Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 185,
+    "style": "Post Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 186,
+    "style": "Synthpop",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 187,
+    "style": "Experimental Funk Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 188,
+    "style": "Heavy Hardcore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 189,
+    "style": "Progressive Post-Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 190,
+    "style": "Cyberpunk",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 191,
+    "style": "Heady Psych",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 192,
+    "style": "Avant-Garde Black Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 193,
+    "style": "Post-Grunge",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 194,
+    "style": "Symphonic Deathcore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 195,
+    "style": "Abyssal Death Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 196,
+    "style": "Rock 'n' Roll",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 197,
+    "style": "World Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 198,
+    "style": "Folk Punk",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 199,
+    "style": "DreamSludge",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 200,
+    "style": "Short Sharp Shock) (Crossover Thrash",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 201,
+    "style": "Math Metal Progressif",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 202,
+    "style": "Occitan Folk Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 203,
+    "style": "Fast thrashcore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 204,
+    "style": "Hip Hop",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 205,
+    "style": "Aggrotech",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 206,
+    "style": "Symphonic Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 207,
+    "style": "Punk Power Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 208,
+    "style": "Electro",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 209,
+    "style": "Deathrock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 210,
+    "style": "Punk Rock Folk",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 211,
+    "style": "Occult Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 212,
+    "style": "Hardcore Metal Legend",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 213,
+    "style": "Folk Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 214,
+    "style": "Funk Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 215,
+    "style": "Ska Punk",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 216,
+    "style": "Cyber Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 217,
+    "style": "Big Beat",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 218,
+    "style": "Blackened Screamo Violence.",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 219,
+    "style": "Gothic Rock",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 220,
+    "style": "Monochromatic Punk of Death",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 221,
+    "style": "Symphonic Folk Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 222,
+    "style": "Satanic Doo Wop",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 223,
+    "style": "Rock n Roll",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 224,
+    "style": "Dissonant Death Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 225,
+    "style": "Parody Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 226,
+    "style": "Progressive Thrash Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 227,
+    "style": "Thrashcore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 228,
+    "style": "Black Death Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 229,
+    "style": "Noise Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 230,
+    "style": "Doom",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 231,
+    "style": "Straight Edge Metalcore",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 232,
+    "style": "Neoclassical Metal",
+    "style_parent": null,
+    "nb_groupes": 1
+  },
+  {
+    "id_style": 233,
+    "style": "Emo Violence",
+    "style_parent": null,
+    "nb_groupes": 1
+  }
+]
